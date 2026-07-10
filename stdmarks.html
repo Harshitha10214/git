@@ -1,0 +1,87 @@
+<html>
+<head>
+<script>
+function tot()
+{
+var m1,m2,m3;
+m1=parseInt(document.form1.marks1.value);
+m2=parseInt(document.form1.marks2.value);
+m3=parseInt(document.form1.marks3.value);
+document.form1.total.value=m1+m2+m3;
+}
+function ave()
+{
+var tot;
+tot=parseInt(document.form1.total.value);
+document.form1.average.value=tot/3;
+}
+function gra()
+{
+var m1,m2,m3;
+m1=parseInt(document.form1.marks1.value);
+m2=parseInt(document.form1.marks2.value);
+m3=parseInt(document.form1.marks3.value);
+var ave=parseInt(document.form1.average.value);
+if (m1>=35 && m2>=35 && m3>=35)
+{
+    if (ave>=75 && ave<=100)
+    {
+      document.form1.grade.value="Distinction";
+    }
+    else if (ave>=60 && ave<75)
+    {
+      document.form1.grade.value="First";
+    }
+    else if (ave>=50 && ave<=60)
+    {
+      document.form1.grade.value="Second";
+    }
+    else if (ave>=35 && ave<50)
+    {
+      document.form1.grade.value="Third";
+    } 
+}
+else
+{
+document.form1.grade.value="Re-Appear";
+}
+
+
+
+
+
+}
+</script>
+</head>
+
+
+<body>
+<form name="form1">
+<table>
+<tr>
+<td align="right">Student number
+<td><input type="text" name="sno">
+<tr>
+<td align="right">Student name
+<td><input type="text" name="sname">
+<tr>
+<td align="right">Subject1 marks
+<td><input type="text" name="marks1">
+<tr>
+<td align="right">Subject2 marks
+<td><input type="text" name="marks2">
+<tr>
+<td align="right">Subject3 marks
+<td><input type="text" name="marks3" onblur="tot()">
+<tr>
+<td align="right">Total marks
+<td><input type="text" name="total" onblur="ave()">
+<tr>
+<td align="right">Average marks
+<td><input type="text" name="average" onblur="gra()">
+<tr>
+<td align="right">Student grade
+<td><input type="text" name="grade">
+</table>
+</form>
+</html>

@@ -1,0 +1,38 @@
+<html>
+<head>
+<script>
+function nod()
+{
+var s;
+s= window.prompt("enter a month in a number");
+if(s==1 || s==3 || s==5 || s==7 || s==8 || s==10 || s==12)
+{
+ window.alert("31 days");
+}
+else if(s==4 || s==6 || s==9 || s==11)
+{
+ window.alert("30 days");
+}
+else if(s==2)
+{
+y=window.prompt("enter the year")
+ if(((y % 4)==0 && (y % 100)!=0)|| (y % 400)==0)
+ {
+ window.alert("29 days");
+ }
+ else 
+ {
+ window.alert("28 days");
+ }
+}
+else
+{
+window.alert("invalid month");
+}
+}
+</script>
+</head>
+<body onload="nod()">
+</body>
+
+</html>

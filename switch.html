@@ -1,0 +1,53 @@
+<DOCTYPE html>
+<html>
+<head>
+<script>
+function btn_Submit()
+{
+var i,j,op;
+i=parseInt(document.f1.t1.value);
+j=parseInt(document.f1.t2.value);
+op=document.f1.t3.value;
+
+switch(op)
+{
+case '+':
+result=i+j;
+break;
+
+case '-':
+result=i-j;
+break;
+
+case '*':
+result=i*j;
+break;
+
+case '/':
+result=i/j;
+break;
+
+case '%':
+result=i%j;
+break;
+
+
+
+}
+document.f1.result.value=result;
+}
+</script>
+</head>
+
+<body>
+<form name="f1">
+first number<input type="text" name="t1"></br>
+second number<input type="text" name="t2"></br>
+operator<input type"text" name="t3"></br>
+<input type="reset" name="reset" value="Reset">
+<input type="button" name="button1" value="Submit" onclick="btn_Submit()"></br>
+Result<input type="text" name="result" readonly>
+</form>
+</body>
+</head>
+</html>
